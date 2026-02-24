@@ -1,0 +1,29 @@
+﻿name: FragileAlliance
+version: 1.0.0
+main: com.dove.fragilealliance.FragileAlliance
+api-version: 1.20
+authors: [Weng]
+description: Fragile Alliance
+commands:
+  fragile:
+    description: Fragile Alliance admin command
+    usage: /fragile <subcommand>
+    permission: fragile.admin
+  testalliance:
+    description: Plugin test command
+    usage: /testalliance
+  hub:
+    description: Teleport to respawn location
+    usage: /hub
+  party:
+    description: Create or manage a party
+    usage: /party <name|add|kick|owner>
+  hello:
+    description: Say hello
+    usage: /hello
+
+permissions:
+  fragile.admin:
+    description: Manage Fragile Alliance game
+    default: op
+

@@ -1,0 +1,99 @@
+# 脆弱的同盟 配置文件
+
+# 平台位置列表（由系统自动管理，请勿手动修改）
+platforms:
+  - ""
+  - ""
+  - ""
+  - ""
+  - ""
+  - ""
+
+# 游戏时间设置（单位：秒）
+day-duration: 180
+dusk-duration: 30
+night-duration: 300
+deathmatch-duration: 120
+
+# 保护区域半径（格）
+protection-radius: 10
+
+# 全队保护次数
+protection-chances: 3
+
+# 飞升者初始血量（心数）
+ascender-health: 2
+
+# 叛徒发光间隔（秒）
+traitor-glow-interval: 5
+
+# 暗市刷新间隔（秒）
+blackmarket-respawn-interval: 60
+
+# 团队默认启用
+team-enabled: true
+
+# 队伍地皮半径（格数，默认1即3x3区域）
+team-spawn-radius: 1
+
+# 各阶段天气设置（sun/rain/thunder）
+weather:
+  day: sun
+  dusk: sun
+  night: sun
+
+# 飞升胜利所需秒数
+ascend-win-time: 100
+
+# 陷阱平台消失时间（秒）
+trap-platform-disappear-time: 10
+
+# 飞升速度设置
+ascend-slow-height: 20
+ascend-stop-percent: 0.1
+
+# 血量下降设置
+ascend-health-damage-interval: 6
+ascend-health-damage-amount: 0.5
+
+# 新人出生点（由系统自动保存）
+spawn-location: "world,0,64,0,0,0"
+
+# 复活点（旁观者出现位置，由系统自动保存）
+respawn-location: "world,0,64,0,0,0"
+
+# 飞升区域模式开关
+area-mode-enabled: false
+trigger-mode-enabled: false
+
+# 飞升大区域（由 /fragile setmainarea 命令设置）
+ascend-platform:
+  min-x: 0
+  min-y: 64
+  min-z: 0
+  max-x: 10
+  max-y: 64
+  max-z: 10
+
+# 飞升触发区域（由 /fragile settriggerarea 命令设置）
+ascend-trigger:
+  min-x: 2
+  min-y: 64
+  min-z: 2
+  max-x: 8
+  max-y: 64
+  max-z: 8
+
+# 雪球伤害（心数）
+snowball-damage: 0.5
+# 雪球击退强度
+snowball-knockback: 1.0
+
+# 暗市GUI大小（9的倍数）
+blackmarket-gui-size: 9
+
+# Platform fallback: allow ascend trigger by area even when platform_data is missing
+platform-area-fallback-enabled: true
+
+# Auto-repair platform_data.yml from world blocks when fallback is used
+platform-autorepair-enabled: true

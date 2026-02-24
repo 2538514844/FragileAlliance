@@ -1,0 +1,80 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <!-- 杩欎笁琛屽繀椤诲～鍐欙紝鍚﹀垯 Maven 鏃犳硶鏋勫缓 -->
+    <groupId>com.dove.fragilealliance</groupId>      <!-- 渚嬪 io.github.zhangsan -->
+    <artifactId>fragile-alliance</artifactId>  <!-- 鎻掍欢鍚嶇О锛屽皬鍐欒繛瀛楃 -->
+    <version>1.0.0</version>                    <!-- 褰撳墠鐗堟湰鍙?-->
+
+    <packaging>jar</packaging>
+
+    <name>FragileAlliance</name>  <!-- 鍙€夌殑鏄剧ず鍚嶇О -->
+
+    <properties>
+        <java.version>17</java.version>        <!-- 鏀逛负 Java 17锛屽洜涓?1.20.1 闇€瑕?Java 17 -->
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    </properties>
+
+    <!-- 娣诲姞浠撳簱锛岃 Maven 鑳芥壘鍒?Spigot API -->
+    <repositories>
+        <repository>
+            <id>spigot-repo</id>
+            <url>https://hub.spigotmc.org/nexus/content/repositories/snapshots/</url>
+        </repository>
+        <!-- 鍙€夛細闃块噷浜戦暅鍍忓姞閫熷浗鍐呬笅杞?-->
+        <repository>
+            <id>aliyun</id>
+            <url>https://maven.aliyun.com/repository/public</url>
+        </repository>
+    </repositories>
+
+    <!-- 娣诲姞 Spigot API 渚濊禆 -->
+    <dependencies>
+        <dependency>
+            <groupId>org.spigotmc</groupId>
+            <artifactId>spigot-api</artifactId>
+            <version>1.20.1-R0.1-SNAPSHOT</version> <!-- 鏀逛负 1.20.1 鐗堟湰 -->
+            <scope>provided</scope>
+        </dependency>
+    </dependencies>
+
+    <build>
+        <plugins>
+            <!-- 缂栬瘧鎻掍欢锛屾寚瀹?Java 17 -->
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-compiler-plugin</artifactId>
+                <version>3.8.1</version>
+                <configuration>
+                    <source>${java.version}</source>
+                    <target>${java.version}</target>
+                </configuration>
+            </plugin>
+
+            <!-- 鎵撳寘鎻掍欢锛堝彲閫夛紝濡傛灉闇€瑕佹妸渚濊禆鎵撳寘杩?jar锛屼竴鑸笉鐢級 -->
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-shade-plugin</artifactId>
+                <version>3.5.0</version> <!-- 鏀规垚绋冲畾鐗?-->
+                <executions>
+                    <execution>
+                        <phase>package</phase>
+                        <goals>
+                            <goal>shade</goal>
+                        </goals>
+                    </execution>
+                </executions>
+            </plugin>
+        </plugins>
+
+        <resources>
+            <resource>
+                <directory>src/main/resources</directory>
+                <filtering>true</filtering>
+            </resource>
+        </resources>
+    </build>
+</project>

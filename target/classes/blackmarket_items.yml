@@ -1,0 +1,57 @@
+# Black market item definitions
+# price is used as health percent cost for normal items.
+# traitor effect ignores this and always sets max health to 50%.
+
+items:
+  traitor:
+    slot: 1
+    material: DIAMOND_PICKAXE
+    name:
+      zh: "&c叛徒手稿"
+      en: "&cTraitor Manuscript"
+    lore:
+      zh:
+        - "&7购买后，最大生命值变为 50%"
+        - "&7获得带特殊 NBT 的手稿"
+      en:
+        - "&7After purchase, max health becomes 50%"
+        - "&7Receive manuscript with special NBT"
+    price: 90
+    effect: traitor
+    amount: 1
+
+  snowballs:
+    slot: 3
+    material: SNOWBALL
+    name:
+      zh: "&b雪球 x8"
+      en: "&bSnowball x8"
+    lore:
+      zh:
+        - "&7消耗当前生命值的 20%"
+        - "&7用于击退敌人"
+      en:
+        - "&7Costs 20% current health"
+        - "&7Use to knock enemies back"
+    price: 20
+    effect: snowballs
+    amount: 8
+
+  protection:
+    slot: 5
+    material: EMERALD
+    name:
+      zh: "&a守护祝福"
+      en: "&aProtection Blessing"
+    lore:
+      zh:
+        - "&7消耗当前生命值的 50%"
+        - "&7队伍保护次数 +1"
+        - "&7每局限购一次"
+      en:
+        - "&7Costs 50% current health"
+        - "&7Team protection chances +1"
+        - "&7Once per round"
+    price: 50
+    effect: protection
+    amount: 1
